@@ -1,4 +1,4 @@
-# Gmail Shortcuts (Chrome Extension)
+# Gmail Keyboard Shortcuts: Snooze, Search & Navigate (Chrome Extension)
 
 A lightweight, non-invasive Chrome extension that adds lightning-fast keyboard shortcuts for email search, navigation, and Gmail's Snooze menu.
 
@@ -69,7 +69,7 @@ Snooze: [T] Tomorrow  |  [W] Next week  |  [M] Later this week  |  [D] Pick date
 
 To customize your keyboard shortcuts or HUD behavior:
 
-1. Right-click the **Gmail Shortcuts** extension icon in your Chrome toolbar → select **Options** (or go to `chrome://extensions` → **Details** on Gmail Shortcuts → **Extension options**).
+1. Right-click the **Gmail Keyboard Shortcuts** extension icon in your Chrome toolbar → select **Options** (or go to `chrome://extensions` → **Details** on Gmail Keyboard Shortcuts → **Extension options**).
 2. Configure:
    - **Enable `;` shortcut** (Find all from sender)
    - **Enable `'` shortcut** (Find all with this subject)
